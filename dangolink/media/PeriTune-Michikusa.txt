@@ -1,0 +1,17 @@
+ぽんぬきだんご　音楽クレジット
+Michikusa — PeriTune（作曲・配布）
+公開日　2015年11月23日　　出典確認日　2026年11月29日
+
+作品・配布元　https://peritune.com/blog/2015/11/23/michikusa/
+取得元　https://peritune.com/loop/PerituneMaterial_Michikusa_loop.zip
+使用ファイル　PerituneMaterial_Michikusa_loop.ogg（作者提供ループ）
+利用規約　https://peritune.com/about/
+規約の経過措置　https://peritune.com/blog/2026/03/01/terms-update/
+ライセンス　Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+この曲の個別ページにはCC BY 4.0が明記され、2026年2月以前の曲には同ライセンスが継続する。営利を含むゲーム・アプリのBGMとして利用でき、App Store配布・広告収益化を含む今回の用途に使用する。作者は現行規約で表記を任意としている。本作は設定画面で曲名と作者を表示し、このファイルにも出典・ライセンス・加工内容を同梱する。
+
+ゲーム内のBGMとしてUnityプレイヤーデータに組み込み、楽曲単体の販売や素材再配布は行わない。作者はゲーム用のファイル暗号化を容認し、有償作品で原音が直接取り出せる状態での同梱を避けるよう案内している。ゲーム映像での使用を含み、楽曲をContent IDに登録しない。
+
+加工　公式ループを32 kHzステレオに変換し、音量を調整。先頭・末尾の各4ミリ秒をコサインカーブで整え、34小節（63.75秒）の長さを保持した。タイトルとプレイで同じ曲を連続再生し、プレイ中は音量を下げ、抜き・連鎖に合わせて一時的にさらに下げる。
