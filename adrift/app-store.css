@@ -1,0 +1,25 @@
+.app-store-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem 1rem;
+}
+
+.app-store-badge {
+  display: inline-block;
+  vertical-align: top;
+}
+
+.app-store-badge img {
+  display: block;
+  width: auto;
+  height: 44px;
+}
+
+.game .app-store-platforms {
+  margin: .75rem 0 0;
+  color: #eef1ef;
+  font-size: .875rem;
+}
+
+.game .app-store-platforms small { margin-top: 0; }
