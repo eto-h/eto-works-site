@@ -1,8 +1,9 @@
-const badge = document.querySelector('.app-store-badge');
-
-if (badge && !/^ja(?:-|$)/i.test(navigator.language || 'ja')) {
-  const image = badge.querySelector('img');
-  image.src = image.dataset.englishSrc;
-  image.alt = 'Download ADRIFT on the App Store';
-  badge.lang = 'en';
+if (!/^ja(?:-|$)/i.test(navigator.language || 'ja')) {
+  document.querySelectorAll('.app-store-badge').forEach(badge => {
+    const image = badge.querySelector('img');
+    if (!image?.dataset.englishSrc) return;
+    image.src = image.dataset.englishSrc;
+    image.alt = `Download ${badge.dataset.appName || 'ADRIFT'} on the App Store`;
+    badge.lang = 'en';
+  });
 }
